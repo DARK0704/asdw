@@ -13,9 +13,9 @@ def is_prime(n):
 primes = [num for num in range(1, 101) if is_prime(num)]
 
 # 3. Save the list of primes to a file named primes.txt
-with open(primes.txt, w) as f:
+with open("primes.txt", "w") as f:
     for prime in primes:
-        f.write(str(prime) + n)
+        f.write(str(prime) + "\n")
 
-print(Prime numbers saved to primes.txt)
+print("Prime numbers saved to primes.txt")
 
